@@ -7,17 +7,18 @@
     <title>HealNet</title>
     <link rel="shortcut icon" href="./Images/logo.png" type="image/x-icon">
     <!-- Tailwind CSS -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+    <script src="https://cdn.tailwindcss.com"></script>
 
 </head>
 
-<body class="bg-[#f9fdff] text-[#3d3d3d]">
+<body class="text-[#3d3d3d]">
     <!-- Navbar Start -->
-    <nav class="fixed w-full z-20 top-0 start-0 ">
+    <nav class="fixed w-full z-20 top-0 start-0 bg-[#f9fdff]">
         <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
             <a href="./index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
                 <img src="./Images/logo.png" class="h-10" alt="HealNet logo" />
-                <span class="self-center text-3xl font-semibold whitespace-nowrap text-[#0999e0]">HealNet</span>
+                <span class="self-center text-3xl font-semibold whitespace-nowrap text-[#0069AB]">HealNet</span>
             </a>
             <button data-collapse-toggle="navbar-default" type="button"
                 class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
@@ -33,50 +34,52 @@
                     class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
                     <li>
                         <a href="#home"
-                            class="block py-2 px-3 text-[#0999e0] hover:text-[#8ed7fa] bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            class="block py-2 px-3 text-[#0069AB] hover:text-[#8ed7fa] bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
                             aria-current="page">Home</a>
                     </li>
                     <li>
                         <a href="#services"
-                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Services</a>
+                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded md:border-0 md:hover:text-fg-brand md:p-0 ">Services</a>
                     </li>
                     <li>
                         <a href="#findDoctors"
-                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Find
+                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded md:p-0">Find
                             Doctors</a>
                     </li>
                     <li>
                         <a href="#aboutus"
-                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">About
+                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded md:border-0 md:p-0 ">About
                             us</a>
                     </li>
                     <li>
                         <a href="#blog"
-                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Blog</a>
+                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded md:border-0 md:p-0">Blog</a>
                     </li>
                     <li>
                         <a href="#contactus"
-                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact
+                            class="block py-2 px-3 text-heading hover:text-[#8ed7fa] rounded md:border-0 md:p-0">Contact
                             us</a>
                     </li>
 
                 </ul>
             </div>
-            <button
-                class="inline-flex bg-gradient-to-r from-[#82d1f8] to-[#0497df] text-[#f9fdff] items-center border-0 py-3 px-7 focus:outline-none rounded-xl text-base mt-4 md:mt-0">Join
-                Us
-            </button>
+            <div class="p-[2px] rounded-lg bg-gradient-to-r from-[#0069AB] to-[#82d1f8]">
+                <button class="text-white py-3 px-7 w-30">
+                    Join Us
+                </button>
+            </div>
+
         </div>
     </nav>
     <!-- Navbar End -->
 
     <!-- Hero Section Start -->
     <section class="body-font">
-        <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+        <div class="container mx-auto flex px-5 py-12 md:flex-row flex-col items-center">
             <div
                 class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
                 <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium">Your <span
-                        class="bg-gradient-to-r from-[#0497df] to-[#82d1f8] bg-clip-text text-transparent">trusted
+                        class="bg-gradient-to-r from-[#0069AB] to-[#82d1f8] bg-clip-text text-transparent">trusted
                         partner</span>
                     <br class="hidden lg:inline-block">in digital healthcare.
                 </h1>
@@ -93,33 +96,256 @@
                         an appoinment &gt;</button>
                 </div>
                 <div class="pt-7">
-                        <p class="text-[#B0B0B0]">Trusted by millions across the globe:</p>
-                        <div class="flex gap-5 pt-5">
-                            <img src="./Images/ri_amazon-fill-icon.png" style="width: 50px; height: 50px;" alt="amazon icon">
-                            <img src="./Images/ic_baseline-apple-icon.png" style="width: 50px; height: 47px;" alt="apple icon">
-                            <img src="./Images/google-icon.png" style="width: 40px; height: 40px;" alt="google icon">
-                            <img src="./Images/cib_notion-icon.png" style="width: 50px; height: 50px;" alt="notion icon">
-                            <img src="./Images/mdi_spotify-icon.png" style="width: 50px; height: 50px;" alt="spotify icon">
-                            <img src="./Images/mdi_slack-icon.png" style="width: 50px; height: 50px;" alt="slack icon">
-                        </div>
+                    <p class="text-[#B0B0B0]">Trusted by millions across the globe:</p>
+                    <div class="flex block gap-6 pt-3">
+                        <img class="mr-[-10px]" src="./Images/ri_amazon-fill-icon.png"
+                            style="width: 45px; height: 45px;" alt="amazon icon">
+                        <img class="mt-[-6px]" src="./Images/ic_baseline-apple-icon.png"
+                            style="width: 47px; height: 45px;" alt="apple icon">
+                        <img src="./Images/google-icon.png" style="width: 35px; height: 35px;" alt="google icon">
+                        <img src="./Images/cib_notion-icon.png" style="width: 40px; height: 40px;" alt="notion icon">
+                        <img src="./Images/mdi_spotify-icon.png" style="width: 40px; height: 40px;" alt="spotify icon">
+                        <img src="./Images/mdi_slack-icon.png" style="width: 40px; height: 40px;" alt="slack icon">
+                    </div>
                 </div>
             </div>
-            <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 relative">
-                <!-- Main Header Image -->
-                <img class="object-cover object-center rounded" alt="hero" src="./Images/header.png">
-                <!-- Happy Customer Image -->
-                <img class="absolute top-56 right-0 w-52 md:w-56 drop-shadow-lg"
-                    src="./Images/happy-customers-header.png" alt="happy customers">
-                <!-- Appointment Booking -->
-                <img class="absolute top-3/4 left-[-48px] w-68 drop-shadow-lg" src="./Images/appoinment-booking-header.png"
-                    alt="appoinment booking">
-                <!-- Text -->
-                <img class="absolute top-105  left-[63%] -translate-x-1/2 w-74 drop-shadow-lg"
-                    src="./Images/header-text.png" alt="text">
+            <div class="w-full lg:max-w-lg lg:w-full md:w-1/2 w-5/6 w-100">
+                <img class="object-cover object-center rounded w-full h-auto max-w-[820px] mx-auto header-img"
+                    alt="hero" src="./Images/header.png">
             </div>
         </div>
     </section>
     <!-- Hero Section End -->
+
+    <!-- Appointment Steps Section Start -->
+    <section class="body-font pb-5">
+        <div
+            class="container px-5 mx-auto border-2 border-gradient-to-r from-[#0069AB] to-[#82d1f8] rounded-lg p-10 bg-[#f9fdff] drop-shadow-xl relative">
+            <div class="flex flex-col md:flex-row">
+                <!-- Steps -->
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-8">
+                    <h1 class="text-3xl font-medium title-font text-[#0069AB] mb-8">Easily book an appointment in 3
+                        simple steps.</h1>
+                    <div class="flex relative pt-10 pb-16">
+                        <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+                            <div class="h-full w-1 bg-[#e5e7eb] pointer-events-none"></div>
+                        </div>
+                        <div
+                            class="flex-shrink-0 w-6 h-6 rounded-full mt-10 inline-flex items-center justify-center bg-[#0069AB] text-white relative z-10 title-font font-medium text-sm">
+                            1</div>
+                        <div class="flex-grow md:pl-8 pl-6 flex items-start flex-col">
+                            <div class="flex-grow mt-6">
+                                <h2 class="font-medium title-font text-gray-900 mb-1 text-lg">Email Address</h2>
+                                <p class="leading-relaxed">Provide your email address for appointment confirmation and
+                                    updates.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex relative pb-16">
+                        <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+                            <div class="h-full w-1 bg-[#e5e7eb] pointer-events-none"></div>
+                        </div>
+                        <div
+                            class="flex-shrink-0 w-6 h-6 rounded-full mt-10 inline-flex items-center justify-center bg-[#0069AB] text-white relative z-10 title-font font-medium text-sm">
+                            2</div>
+                        <div class="flex-grow md:pl-8 pl-6 flex items-start flex-col">
+                            <div class="flex-grow mt-6">
+                                <h2 class="font-medium title-font text-gray-900 mb-1 text-lg">Contact Number</h2>
+                                <p class="leading-relaxed">Share your contact number for any urgent communication
+                                    regarding your appointment.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex relative pb-10">
+                        <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+                            <div class="h-full w-1 bg-[#e5e7eb] pointer-events-none"></div>
+                        </div>
+                        <div
+                            class="flex-shrink-0 w-6 h-6 rounded-full mt-10 inline-flex items-center justify-center bg-[#0069AB] text-white relative z-10 title-font font-medium text-sm">
+                            3</div>
+                        <div class="flex-grow md:pl-8 pl-6 flex items-start flex-col">
+                            <div class="flex-grow mt-6">
+                                <h2 class="font-medium title-font text-gray-900 mb-1 text-lg">Date of Appointment</h2>
+                                <p class="leading-relaxed">Select a convenient date and time for your appointment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Form -->
+                <div class="md:w-1/2 bg-white p-8 rounded-lg shadow-md">
+                    <div class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Email Address</label>
+                            <input type="email" placeholder="Enter your email address"
+                                class="w-full p-4 border border-gray-300 rounded-lg input-focus focus:outline-none focus:border-[#0069AB]" />
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Contact Number</label>
+                            <input type="tel" placeholder="Enter your contact number"
+                                class="w-full p-4 border border-gray-300 rounded-lg input-focus focus:outline-none focus:border-[#0069AB]" />
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Date of Appointment</label>
+                            <input type="datetime-local"
+                                class="w-full p-4 border border-gray-300 rounded-lg input-focus focus:outline-none focus:border-[#0069AB]" />
+                        </div>
+
+                        <div class="flex justify-end mt-8">
+                            <button
+                                class="flex items-center bg-[#0069AB] text-white py-3 px-6 rounded-lg hover:bg-blue-700 transition duration-300 font-medium">
+                                Book Now
+                                <img class="ms-4" src="./Images/tick-mark-icon.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Dots Image -->
+        <img class="absolute ps-4 mt-[-30px]" src="./Images/dots.png" alt="">
+    </section>
+    <!-- Appointment Steps Section End -->
+
+    <!-- Services Section Start -->
+    <section class="body-font">
+        <div class="container px-5 py-12 mx-auto relative">
+            <!-- Wave image -->
+            <img class="absolute ms-[-40px] sm:mt-[170px] md:mt-[165px] mt-[210px]" src="./Images/waves.png" alt="">
+            <div class="text-center mb-20">
+                <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium">Top <span
+                        class="bg-gradient-to-r from-[#0069AB] to-[#82d1f8] bg-clip-text text-transparent">services</span>
+                    we offer
+                </h1>
+                <p class="text-[#B0B0B0] leading-relaxed xl:w-3/4 lg:w-1/2 mx-auto">In today’s fast-paced
+                    world, your health deserves the utmost attention and convenience. That’s why HealNet offers a suite
+                    of integrated services designed to cater to your healthcare needs digitally:</p>
+            </div>
+            <div class="flex flex-wrap -m-4 ">
+                <div class="p-4 lg:w-3/5 md:w-full ">
+                    <div
+                        class="flex border-2 border-[#C5ECFF] rounded-3xl p-8 flex-col shadow-[0_5px_10px_#95DDFF] hover:drop-shadow-xl">
+                        <div
+                            class="w-16 h-16 mb-4 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500 flex-shrink-0">
+                            <img src="./Images/online-consultation-icon.png" alt="Online Consultations">
+                        </div>
+                        <div class="flex-grow">
+                            <h2 class="text-[#0069AB] text-2xl title-font font-medium mb-3">Online Consultations</h2>
+                            <p class="leading-relaxed text-[#6D6D6D]">
+                                Consult with top doctors across various specialties via video or chat communication.
+                                It’s totally
+                                secure, private, and convenient. Choose the best time for an in-person visit with our
+                                easy-to-use
+                                scheduling system, or proceed with our online consultation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4 lg:w-[500px] md:w-full">
+                    <div
+                        class="flex border-2 border-[#C5ECFF] rounded-3xl border-opacity-60 p-8 flex-col shadow-[0_5px_10px_#95DDFF] hover:drop-shadow-xl">
+                        <div
+                            class="w-16 h-16 mb-4 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500 flex-shrink-0">
+                            <img src="./Images/booking.png" alt="Booking Appointments">
+                        </div>
+                        <div class="flex-grow">
+                            <h2 class="text-[#0069AB] text-2xl title-font font-medium mb-3">Booking Appointments</h2>
+                            <p class="leading-relaxed text-[#6D6D6D]">
+                                Choose the best time for an in-person visit with our easy-to-use scheduling system, or
+                                proceed with
+                                our online consultation features.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-12 pt-5">
+                <div
+                    class="p-5 md:w-[30%] h-[250px] w-full flex flex-col border-2 border-[#C5ECFF] rounded-3xl shadow-[0_5px_10px_#95DDFF] hover:drop-shadow-xl">
+                    <div
+                        class="w-16 h-16 mb-4 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500">
+                        <img src="./Images/prescription-icon.png" alt="Prescriptions">
+                    </div>
+                    <div class="flex-grow">
+                        <h2 class="text-[#0069AB] text-2xl title-font font-medium mb-3">Prescriptions</h2>
+                        <p class="leading-relaxed text-[#6D6D6D]">
+                            Receive and renew prescriptions digitally after your consultation with our specialists.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="p-5 md:w-[30%] w-full flex flex-col border-2 border-[#C5ECFF] rounded-3xl shadow-[0_5px_10px_#95DDFF] hover:drop-shadow-xl">
+                    <div
+                        class="w-16 h-16 mb-4 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500">
+                        <img src="./Images/medical-notes-icon.png" alt="Medical Notes">
+                    </div>
+                    <div class="flex-grow">
+                        <h2 class="text-[#0069AB] text-2xl title-font font-medium mb-3">Medical Notes</h2>
+                        <p class="leading-relaxed text-[#6D6D6D]">
+                            Obtain necessary medical notes for work or school with only a few clicks of hassle.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="p-5 md:w-[30%] w-full flex flex-col border-2 border-[#C5ECFF] rounded-3xl shadow-[0_5px_10px_#95DDFF] hover:drop-shadow-xl">
+                    <div
+                        class="w-16 h-16 mb-4 inline-flex items-center justify-center rounded-full bg-indigo-100 text-indigo-500">
+                        <img src="./Images/medicine-refil-icon.png" alt="Medicine Refills">
+                    </div>
+                    <div class="flex-grow">
+                        <h2 class="text-[#0069AB] text-2xl font-medium mb-3">Medicine Refills</h2>
+                        <p class="leading-relaxed text-[#6D6D6D]">
+                            Skip the pharmacy queues and save time + energy by ordering medicine refills online.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section End -->
+
+    <!-- About us Section Start -->
+    <section class="container mx-auto px-5 py-12 body-font border-2 border-[#C5ECFF] rounded-3xl shadow-[0_5px_0px_#95DDFF]">
+        <h1 class="title-font text-center sm:text-4xl text-3xl mb-12 font-medium">
+            <span class="bg-gradient-to-r from-[#0069AB] to-[#82d1f8] bg-clip-text text-transparent">
+                HealNet’s Story:
+            </span>
+            Get to know us
+        </h1>
+
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-16">
+            <div class="w-full md:w-1/2 lg:w-1/2">
+                <img class="object-cover object-center w-full" alt="hero" src="./Images/about.png">
+            </div>
+            <div class="w-full md:w-1/2 lg:w-1/2 flex flex-col md:items-start md:text-left items-center text-center">
+
+                <p class="mb-8 leading-relaxed text-[#6D6D6D] text-[17px] md:text-[18px]">
+                    HealNet is more than just an online medical service; it’s a movement towards accessible,
+                    efficient, and compassionate healthcare for all. Founded by a team of visionary doctors,
+                    healthcare professionals, and technology experts, we are driven by the mission to deliver
+                    exceptional medical care directly to you, no matter where you are. Our platform is built
+                    on the pillars of trust, innovation, and patient-centricity, ensuring that every interaction
+                    is personalized and every treatment plan is tailored to your unique needs. With a network
+                    of licensed practitioners from diverse medical fields, we guarantee comprehensive care
+                    that’s just a click away.
+                </p>
+
+                <div class="flex justify-center md:justify-start">
+                    <button
+                        class="inline-flex text-white font-semibold bg-[#00A4F4] border-0 py-3 px-12 w-82 md:w-74 focus:outline-none rounded text-xl">
+                        Learn more about us
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- About us Section End -->
+
 
 </body>
 
